@@ -44,6 +44,11 @@ After that, just sync as usual. **Tools → Loadout…** shows what is mirrored 
 - Preview mode lists incoming changes without applying them; Paused mode does nothing (Tools → Loadout… → More → Mode).
 - Install Loadout only once per computer. If two copies are installed, only one runs.
 
+## Support & More Add-ons
+
+- **Support development:** If Loadout saves you time, you can tip on [Ko-fi](https://ko-fi.com/wheresmydong) (also in **Tools → Loadout…**).
+- **My other add-ons:** [Backdrop Video](https://ankiweb.net/shared/info/112379335) (blurred video or side-by-side split pane while studying) · [Read Aloud](https://ankiweb.net/shared/info/1227298382) (highlight text & press V to hear it) · [Anki Atlas](https://ankiweb.net/shared/info/1177080378) (Mastery Grid & 3D Knowledge Map) · [GitHub](https://github.com/wheresmydong)
+
 **COMPLETELY VIBED CODED WITH CLAUDE AI, THE GOAT.**
 
 **This is a beta.** It's in use syncing a Mac and a Windows PC, but setups vary. If something looks wrong, **Tools → Loadout… → More → Open log folder** has a log that helps me fix it. Please report problems rather than leaving a low rating, so I can fix them.

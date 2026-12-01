@@ -186,9 +186,12 @@ run them with `QT_QPA_PLATFORM=offscreen`.
 The core (`rules.py`, `scan.py`, `blobs.py`, `engine.py`) doesn't import Anki.
 `anki_device.py`, `gui.py` and `main.py` connect it to Anki.
 
-## Bug Reports & Feedback
+## Bug Reports & Support
 
-Please open an [issue](https://github.com/wilsondong41/anki-loadout/issues) with your OS(es), Anki version, and what happened.
+Please open an [issue](https://github.com/wheresmydong/anki-loadout/issues) with your OS(es), Anki version, and what happened.
+
+If you'd like to support development: [Ko-fi](https://ko-fi.com/wheresmydong).
+More add-ons: [Backdrop Video](https://ankiweb.net/shared/info/112379335) · [Read Aloud](https://ankiweb.net/shared/info/1227298382) · [Anki Atlas](https://ankiweb.net/shared/info/1177080378) · [GitHub](https://github.com/wheresmydong)
 
 ---
 

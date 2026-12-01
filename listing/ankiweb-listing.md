@@ -12,7 +12,7 @@ sync addons settings backup computers share preferences config
 
 ## Support Page
 
-https://github.com/wilsondong41/anki-loadout/issues
+https://github.com/wheresmydong/anki-loadout/issues
 
 ## Branches
 

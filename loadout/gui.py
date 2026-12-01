@@ -32,7 +32,14 @@ from aqt.qt import (
     QVBoxLayout,
     QWidget,
 )
-from aqt.utils import askUser, disable_help_button, restoreGeom, saveGeom, showInfo, showWarning
+from aqt.utils import askUser, disable_help_button, openLink, restoreGeom, saveGeom, showInfo, showWarning
+
+OTHER_ADDONS = [
+    ("Backdrop Video", "https://ankiweb.net/shared/info/112379335", "Soft video or live stream behind your cards"),
+    ("Read Aloud", "https://ankiweb.net/shared/info/1227298382", "Highlight card text and press V to hear it"),
+    ("Anki Atlas", "https://ankiweb.net/shared/info/1177080378", "Visual Mastery Grid & 3D Knowledge Map"),
+]
+DONATE_URL = "https://ko-fi.com/wheresmydong"
 
 if TYPE_CHECKING:
     from .engine import Engine
@@ -331,6 +338,20 @@ class LoadoutWindow(QDialog):
 
         version = QLabel(f"<small>Loadout {VERSION}</small>")
         bottom.addWidget(version)
+        self.more_addons_button = QPushButton("More Add-ons \u25be")
+        self.more_addons_button.setToolTip("See my other Anki add-ons on AnkiWeb")
+        more_addons_menu = QMenu(self.more_addons_button)
+        for name, url, desc in OTHER_ADDONS:
+            more_addons_menu.addAction(f"{name} — {desc}").triggered.connect(lambda _=False, u=url: openLink(u))
+        more_addons_menu.addSeparator()
+        more_addons_menu.addAction("Support / Donate (Ko-fi)…").triggered.connect(lambda _=False: openLink(DONATE_URL))
+        self.more_addons_button.setMenu(more_addons_menu)
+        self.more_addons_button.setStyleSheet("QPushButton::menu-indicator { image: none; width: 0px; }")
+        self.donate_button = QPushButton("Support / Donate")
+        self.donate_button.setToolTip("Support development on Ko-fi")
+        self.donate_button.clicked.connect(lambda _=False: openLink(DONATE_URL))
+        bottom.addWidget(self.more_addons_button)
+        bottom.addWidget(self.donate_button)
         bottom.addStretch()
         close = QPushButton("Close")
         close.clicked.connect(self.close)
